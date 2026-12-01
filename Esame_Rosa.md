@@ -1,6 +1,8 @@
-# Guardare il cambiamento climatico
+# Il Lago che scompare 
 
-## sottotitolo su ghiaccio e vegetazione
+## Siccità e sfruttamento idrico stanno prosciugando il Lago Ciad e le comunità che dipendono da esso
+
+Il Lago Ciad era considerato uno dei laghi più grandi al mondo, ma dal ... la sua superficie si è ridotta del ... 
 
 Data were gathered from the [Earth Observatory site](https://earthobservatory.nasa.gov/).
 
